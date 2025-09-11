@@ -30,15 +30,22 @@
             userZipCode =int.Parse(Console.ReadLine());
             Console.WriteLine("In which country?");
             userCountry = Console.ReadLine();
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine("+--------------------------------------------+");
+            Console.WriteLine("                  MAIN LABEL                  ");
+            Console.WriteLine("+--------------------------------------------+");
+            Console.ResetColor();
+            Console.WriteLine($"Name:\t\t{userName}\n" +
+                $"Height:\t\t{userHeightInMeters}m\n" +
+                $"Age:\t\t{userAge} years\n" +
+                $"PhoneNumber:\t{userPhoneNumber}\n" +
+                $"Street Adress:\t{userStreetAddress}\n" +
+                $"City:\t\t{userCity},{userZipCode}\n" +
+                $"Country:\t{userCountry}\n ");
 
-
-            Console.WriteLine($"Name: {userName}\n" +
-                $"Height: {userHeightInMeters}m\n" +
-                $"Age: {userAge} years\n" +
-                $"PhoneNumber: {userPhoneNumber}\n" +
-                $"Street Adress: {userStreetAddress}\n" +
-                $"City: {userCity},{userZipCode}\n" +
-                $"Country: {userCountry}\n ");
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine("+--------------------------------------------+");
+            Console.ResetColor();
             Console.ReadKey();
         }
     }
